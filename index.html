@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppStore Premium - Découvrez les meilleures applications mobiles</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/iframe.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-mobile-alt"></i>
+                <span>AppStore Premium</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#apps">Applications</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Découvrez les Applications qui Changent Votre Quotidien</h1>
+                <p>Explorez notre sélection d'applications mobiles exceptionnelles qui transformeront votre expérience numérique.</p>
+                <a href="#apps" class="cta-button">Découvrir les Apps</a>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-mobile-alt hero-icon"></i>
+            </div>
+        </section>
+
+        <section id="apps" class="applications">
+            <h2>Nos Applications Favorites</h2>
+            <div class="app-grid">
+                <div class="app-card instagram-card">
+                    <div class="app-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>Partagez vos moments avec le monde entier</p>
+                    <div class="app-stats">
+                        <span><i class="fas fa-star"></i> 4.8</span>
+                        <span><i class="fas fa-download"></i> 2B+</span>
+                    </div>
+                    <a href="instagram.html" class="app-link">En savoir plus</a>
+                </div>
+
+                <div class="app-card spotify-card">
+                    <div class="app-icon">
+                        <i class="fab fa-spotify"></i>
+                    </div>
+                    <h3>Spotify</h3>
+                    <p>Votre musique, partout et à tout moment</p>
+                    <div class="app-stats">
+                        <span><i class="fas fa-star"></i> 4.7</span>
+                        <span><i class="fas fa-download"></i> 1B+</span>
+                    </div>
+                    <a href="spotify.html" class="app-link">En savoir plus</a>
+                </div>
+
+                <div class="app-card whatsapp-card">
+                    <div class="app-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Restez connecté avec vos proches</p>
+                    <div class="app-stats">
+                        <span><i class="fas fa-star"></i> 4.6</span>
+                        <span><i class="fas fa-download"></i> 5B+</span>
+                    </div>
+                    <a href="whatsapp.html" class="app-link">En savoir plus</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="about-content">
+                <h2>Pourquoi Choisir Nos Applications ?</h2>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Sécurisé</h3>
+                        <p>Toutes nos applications sont vérifiées et sécurisées</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-rocket"></i>
+                        <h3>Performance</h3>
+                        <p>Des applications optimisées pour une expérience fluide</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-users"></i>
+                        <h3>Communauté</h3>
+                        <p>Rejoignez des millions d'utilisateurs satisfaits</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="contact-container">
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nom">Nom complet</label>
+                            <input type="text" id="nom" name="nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="sujet">Sujet</label>
+                        <select id="sujet" name="sujet" required>
+                            <option value="">Choisissez un sujet</option>
+                            <option value="question">Question générale</option>
+                            <option value="suggestion">Suggestion d'application</option>
+                            <option value="probleme">Problème technique</option>
+                            <option value="partenariat">Partenariat</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="newsletter">
+                            <span class="checkmark"></span>
+                            Je souhaite recevoir la newsletter
+                        </label>
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="conditions" required>
+                            <span class="checkmark"></span>
+                            J'accepte les conditions d'utilisation
+                        </label>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Envoyer le message
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <iframe src="footer.html" scrolling="no"></iframe>
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* Iframe Footer Styles */
+iframe[src="footer.html"] {
+    border: none;
+    width: 100%;
+    height: 400px;
+    display: block;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* Responsive iframe */
+@media (max-width: 768px) {
+    iframe[src="footer.html"] {
+        height: 550px;
+    }
+}
+
+@media (max-width: 480px) {
+    iframe[src="footer.html"] {
+        height: 520px;
+    }
+}
+
+@media (max-width: 320px) {
+    iframe[src="footer.html"] {
+        height: 500px;
+    }
+}

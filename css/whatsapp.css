@@ -1,0 +1,847 @@
+/* WhatsApp Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 50%, #075e54 100%);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Navigation */
+header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: #25d366;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.logo a:hover {
+    color: #128c7e;
+}
+
+.whatsapp-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #25d366;
+}
+
+.whatsapp-logo i {
+    font-size: 2rem;
+}
+
+/* Hero Section */
+.hero-whatsapp {
+    padding: 8rem 2rem 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 30px;
+    padding: 3rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.content-section {
+    flex: 1;
+}
+
+.content-section h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #25d366;
+}
+
+.tagline {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #128c7e;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+}
+
+.description {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 2.5rem;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: rgba(37, 211, 102, 0.1);
+    border-radius: 15px;
+    border-left: 4px solid #25d366;
+    transition: all 0.3s ease;
+}
+
+.feature:hover {
+    background: rgba(37, 211, 102, 0.15);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.2);
+}
+
+.feature i {
+    font-size: 1.8rem;
+    color: #25d366;
+    margin-top: 0.2rem;
+}
+
+.feature h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.feature p {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.download-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.download-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.download-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1rem 1.5rem;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.3);
+    border: 2px solid transparent;
+}
+
+.download-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(37, 211, 102, 0.4);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.download-btn i {
+    font-size: 2rem;
+    color: white;
+}
+
+.download-btn div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.download-btn small {
+    font-size: 0.8rem;
+    opacity: 0.9;
+    color: white;
+    font-weight: 400;
+}
+
+.download-btn span {
+    font-size: 1rem;
+    font-weight: 700;
+    color: white;
+}
+
+/* Phone Mockup */
+.app-showcase {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.phone-mockup {
+    width: 280px;
+    height: 560px;
+    background: #000;
+    border-radius: 35px;
+    padding: 25px;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.phone-screen {
+    width: 100%;
+    height: 100%;
+    background: #e5ddd5;
+    border-radius: 25px;
+    overflow: hidden;
+    position: relative;
+}
+
+.whatsapp-interface {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+}
+
+.wa-header {
+    background: #075e54;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+.wa-header i:first-child {
+    font-size: 1.5rem;
+}
+
+.wa-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.wa-tabs {
+    background: #075e54;
+    display: flex;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.tab {
+    flex: 1;
+    text-align: center;
+    padding: 0.8rem 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab.active {
+    color: white;
+    border-bottom: 2px solid #25d366;
+}
+
+.chat-list {
+    flex: 1;
+    padding: 0.5rem 0;
+    background: white;
+}
+
+.chat-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.chat-item:hover {
+    background: #f8f9fa;
+}
+
+.contact-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    margin-right: 1rem;
+    position: relative;
+}
+
+.contact-avatar::before {
+    content: '👤';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.5rem;
+}
+
+.chat-info {
+    flex: 1;
+}
+
+.contact-name {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.2rem;
+    font-size: 0.9rem;
+}
+
+.last-message {
+    color: #999;
+    font-size: 0.8rem;
+}
+
+.chat-meta {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.time {
+    color: #999;
+    font-size: 0.7rem;
+}
+
+.unread-count {
+    background: #25d366;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin-left: auto;
+}
+
+/* Stats Section */
+.stats-section {
+    padding: 4rem 2rem;
+    background: rgba(255, 255, 255, 0.9);
+    margin: 2rem 0;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.stat {
+    text-align: center;
+    padding: 2.5rem;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid #25d366;
+}
+
+.stat-number {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #25d366;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    color: #666;
+    font-weight: 500;
+}
+
+/* Features Showcase */
+.features-showcase {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.features-showcase h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+}
+
+.feature-icon i {
+    font-size: 2rem;
+    color: white;
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.feature-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.feature-visual {
+    margin-top: 1.5rem;
+}
+
+/* Messaging Visual */
+.message {
+    max-width: 80%;
+    padding: 0.8rem 1rem;
+    border-radius: 15px;
+    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+    position: relative;
+}
+
+.message.sent {
+    background: #dcf8c6;
+    margin-left: auto;
+    border-bottom-right-radius: 5px;
+}
+
+.message.received {
+    background: #f1f1f2;
+    margin-right: auto;
+    border-bottom-left-radius: 5px;
+}
+
+/* Call Interface */
+.call-interface {
+    background: #075e54;
+    border-radius: 15px;
+    padding: 2rem;
+    color: white;
+}
+
+.caller-info {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.caller-avatar {
+    width: 80px;
+    height: 80px;
+    background: #25d366;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+.caller-avatar::before {
+    content: '👤';
+}
+
+.caller-name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.call-status {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+}
+
+.call-controls {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.call-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.call-btn.mute {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.call-btn.end {
+    background: #ff4757;
+}
+
+.call-btn.video {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.call-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Group Info */
+.group-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: rgba(37, 211, 102, 0.1);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.group-avatar {
+    width: 60px;
+    height: 60px;
+    background: #25d366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.group-name {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.3rem;
+}
+
+.group-members {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Security Badge */
+.security-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    background: rgba(37, 211, 102, 0.1);
+    padding: 1rem;
+    border-radius: 10px;
+    border: 2px solid #25d366;
+}
+
+.security-badge i {
+    font-size: 1.5rem;
+    color: #25d366;
+}
+
+.security-badge span {
+    font-weight: 600;
+    color: #25d366;
+}
+
+/* WhatsApp Business Section */
+.whatsapp-business {
+    padding: 4rem 2rem;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.business-content {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.business-info {
+    flex: 1;
+}
+
+.business-info h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #075e54;
+}
+
+.business-info p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.business-features {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.business-feature {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(37, 211, 102, 0.1);
+    border-radius: 10px;
+    border-left: 4px solid #25d366;
+}
+
+.business-feature i {
+    font-size: 1.5rem;
+    color: #25d366;
+}
+
+.business-feature span {
+    font-weight: 600;
+    color: #333;
+}
+
+.business-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.3);
+    border: 2px solid transparent;
+}
+
+.business-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(37, 211, 102, 0.4);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.business-btn i {
+    color: white;
+    font-size: 1.2rem;
+}
+
+.business-btn span {
+    color: white;
+    font-weight: 600;
+}
+
+.business-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.business-phone {
+    width: 250px;
+    height: 450px;
+    background: #000;
+    border-radius: 30px;
+    padding: 20px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+.business-screen {
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 1rem;
+}
+
+.business-header {
+    background: #075e54;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-weight: 600;
+    margin: -1rem -1rem 1rem;
+}
+
+.catalog-preview {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.catalog-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+.product-image {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    border-radius: 8px;
+}
+
+.product-name {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.3rem;
+}
+
+.product-price {
+    color: #25d366;
+    font-weight: 700;
+}
+
+/* Social Proof */
+.social-proof {
+    padding: 4rem 2rem;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.social-proof h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #075e54;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.3);
+    border: 2px solid transparent;
+}
+
+.social-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(37, 211, 102, 0.4);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.social-link i {
+    font-size: 1.5rem;
+    color: white;
+}
+
+.social-link span {
+    color: white;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .content-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .features {
+        grid-template-columns: 1fr;
+    }
+    
+    .download-buttons {
+        flex-direction: column;
+    }
+    
+    .business-content {
+        flex-direction: column;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+}
